@@ -1,0 +1,124 @@
+HEYLIA DOWNLOAD
+===============
+
+Heylia Download télécharge une vidéo (MP4) ou un son (MP3) à partir d'un lien
+YouTube ou d'un autre site pris en charge par yt-dlp. Tout se passe sur votre
+ordinateur : aucun serveur, aucun compte, aucune télémétrie.
+
+INSTALLATION (version portable)
+-------------------------------
+1. Faites un clic droit sur « Heylia-Download-1.0.0-portable.zip », puis
+   « Extraire tout… ». Choisissez un dossier, par exemple Documents.
+2. Ouvrez le dossier « Heylia Download » et double-cliquez sur
+   « Heylia Download.exe ». Rien n'est installé dans Windows et aucun droit
+   d'administrateur n'est requis.
+3. Pour la retrouver facilement : clic droit sur « Heylia Download.exe »,
+   « Envoyer vers », « Bureau (créer un raccourci) ».
+Pour la supprimer : fermez l'application et supprimez le dossier. Vos réglages
+et votre historique sont dans %APPDATA%\Heylia Download (à supprimer aussi si
+vous voulez tout effacer).
+
+PREMIER LANCEMENT ET SMARTSCREEN
+--------------------------------
+Windows peut afficher « Windows a protégé votre ordinateur », parce que
+l'application n'est pas signée par un éditeur reconnu. Cliquez sur
+« Informations complémentaires », puis sur « Exécuter quand même ».
+L'avertissement n'apparaît qu'une fois. Si le zip a été téléchargé, vous pouvez
+aussi faire clic droit sur le zip, « Propriétés », cocher « Débloquer », puis
+extraire.
+
+UTILISATION
+-----------
+Quatre onglets en haut : Télécharger, Images, Enlever le fond, Convertir.
+Tout se passe sur votre ordinateur : aucun fichier n'est envoyé en ligne.
+
+TÉLÉCHARGER
+1. Collez le lien (ou cliquez sur « Coller »), puis « Analyser » ou Entrée.
+2. Choisissez MP4 (vidéo) ou MP3 (audio 320 kbps).
+3. En MP4, choisissez la qualité, jusqu'à 4320p (8K) quand le site l'offre.
+   Seules les qualités réellement offertes sont listées. Deux types de fichier :
+   - « Compatible Windows (H.264) » : se lit partout. Si le site n'offre pas de
+     H.264 à cette qualité (souvent en 1440p, 4K et 8K), la vidéo est convertie :
+     c'est plus long et le processeur travaille fort. En 8K, le H.264 est très
+     lourd et mal lu par beaucoup d'ordinateurs (30 images par seconde au
+     maximum) : préférez « Qualité maximale » ou la 4K.
+   - « Qualité maximale (rapide, sans conversion) » : garde la piste d'origine
+     (VP9 ou AV1). Certains lecteurs demandent un module ou VLC.
+4. Cliquez sur « Télécharger ». Les téléchargements se font un à la fois; le
+   suivant démarre tout seul. Vous pouvez annuler à tout moment.
+5. Pour une liste de lecture, choisissez « Seulement cette vidéo » ou « Toute la
+   liste de lecture » (100 vidéos au maximum).
+
+IMAGES
+Déposez des images (ou « Choisir des images… »). Entrées : PNG, JPEG, WebP,
+AVIF, GIF, BMP, TIFF, ICO, HEIC/HEIF. Sorties : PNG, JPEG, WebP, AVIF, GIF, BMP,
+TIFF, ICO. Plusieurs images à la fois, curseur de qualité (JPEG, WebP, AVIF),
+changement de taille facultatif (proportions gardées, pas d'agrandissement).
+Un GIF animé reste animé en GIF ou en WebP, sinon seule la première image est
+gardée (c'est indiqué). Une image transparente enregistrée en JPEG ou BMP 24 bits
+reçoit un fond blanc en JPEG. L'ICO contient une image de 256 px au maximum.
+Le HEIC (photos d'iPhone) est lu grâce à ffmpeg; si un fichier est refusé,
+exportez-le en JPEG depuis l'application Photos.
+
+ENLEVER LE FOND
+Déposez des photos : le sujet est découpé par un modèle d'intelligence
+artificielle libre (BiRefNet, licence MIT) qui tourne sur votre ordinateur, sans
+Internet et sans compte. Résultat en PNG transparent, dans « Sans fond ».
+- « Précise » (modèle complet) : plus lent, bords plus fins.
+- « Rapide » (modèle léger) : environ deux fois plus rapide.
+Sans carte graphique, comptez de quelques secondes à une demi-minute par photo
+selon l'ordinateur. L'aperçu avant/après se règle avec le curseur; le fond de
+l'aperçu peut être un damier, blanc ou noir (bouton « Comparer » sur chaque
+ligne terminée).
+
+CONVERTIR
+Déposez des fichiers : le type est reconnu tout seul et les sorties possibles
+sont proposées pour chaque fichier.
+- Vidéo : MP4, MOV, MKV, WEBM, AVI, GIF animé, ou extraction du son (MP3, WAV,
+  FLAC, AAC, OGG, M4A). Réglages : qualité vidéo et débit audio.
+- Son : MP3, WAV, FLAC, AAC, OGG, M4A.
+- Image : tous les formats ci-dessus, plus PDF.
+- PDF : une image PNG ou JPEG par page, ou le texte en TXT.
+- Texte (TXT, MD, HTML) : PDF.
+- Documents (Word, Excel, PowerPoint, OpenDocument) : conversions faites par
+  LibreOffice. LibreOffice n'est PAS inclus (il pèse plus de 1 Go). S'il est
+  installé sur l'ordinateur (gratuit, libreoffice.org), l'application le trouve
+  toute seule et propose PDF, DOCX, ODT, XLSX, ODS, PPTX, ODP, etc. Sinon, ces
+  conversions sont grisées avec une explication; tout le reste fonctionne.
+
+DOSSIERS DE DESTINATION
+-----------------------
+Téléchargements\Heylia Download pour les vidéos et les sons (créé au besoin);
+les sous-dossiers « Images », « Sans fond » et « Conversions » reçoivent le
+reste. Le bouton « Changer… » de chaque onglet en choisit un autre, mémorisé
+pour la prochaine fois, tout comme le format, la qualité et le type de fichier
+MP4. « Ouvrir le dossier » l'ouvre dans l'Explorateur. Si un fichier du même nom
+existe déjà, le nouveau reçoit un suffixe (1), (2)…
+
+METTRE À JOUR LE MOTEUR
+-----------------------
+Les sites changent souvent, et le moteur de téléchargement (yt-dlp) doit suivre.
+Si un téléchargement échoue sans raison claire, cliquez sur « Mettre à jour le
+moteur » (en bas à droite). L'application affiche la version actuelle de yt-dlp
+et de ffmpeg, puis le résultat : « Le moteur est à jour » ou « Moteur mis à
+jour : ancienne version → nouvelle version ». La mise à jour est refusée tant
+qu'un téléchargement est en cours. Elle demande Internet. Le moteur mis à jour
+est gardé dans %APPDATA%\Heylia Download\bin.
+
+LIMITES
+-------
+- La première photo traitée met un peu plus de temps (chargement du modèle).
+  Le modèle est libéré de la mémoire après 5 minutes d'inactivité.
+- Les vidéos privées, réservées aux abonnés, aux adultes ou à une région ne
+  peuvent pas être téléchargées. Si YouTube demande de confirmer que vous
+  n'êtes pas un robot, réessayez plus tard ou depuis un autre réseau.
+- Ne téléchargez que du contenu que vous avez le droit de copier.
+
+COMPOSANTS INCLUS
+-----------------
+yt-dlp (Unlicense), ffmpeg et ffprobe (gyan.dev, version « essentials »,
+licence GPL : voir resources\bin\LICENSE-ffmpeg.txt), deno (MIT, nécessaire à
+yt-dlp pour YouTube), Electron, sharp et libvips (Apache-2.0 et LGPL, images),
+onnxruntime (MIT) et BiRefNet (MIT, voir resources\modeles\LICENSE-BiRefNet.txt)
+pour enlever le fond, pdf.js (Apache-2.0), pdf-lib (MIT), marked (MIT) et
+@napi-rs/canvas (MIT) pour les PDF.
