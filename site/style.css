@@ -104,3 +104,35 @@ code{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:.92em
 .faq details p{color:var(--muted);margin:0 0 14px;max-width:40em}
 .nav a[hreflang]{font-weight:600}
 @media(max-width:860px){.faq{padding:56px 0}}
+
+/* Pages de contenu : alternatives et blogue (phase 2) */
+.article{padding:40px 0 24px}
+.article .narrow,.faq .narrow{max-width:780px}
+.crumbs{font-size:.95rem;color:var(--muted);margin:0 0 18px}
+.crumbs a{color:var(--muted)}
+.article h1{max-width:22em}
+.article h2{font-size:clamp(1.35rem,2.3vw,1.8rem);margin:44px 0 16px}
+.article h3{font-size:1.15rem;margin:26px 0 8px}
+.article p,.article li{max-width:44em}
+.article li{margin:0 0 .5em}
+.article ul,.article ol{padding-left:1.3em;margin:0 0 1em}
+.byline{color:var(--muted);font-size:.95rem;margin:-8px 0 24px}
+.cta-inline{margin:28px 0 8px}
+.table-wrap{overflow-x:auto;margin:16px 0 24px;border:1px solid var(--line);border-radius:10px}
+table.cmp{border-collapse:collapse;width:100%;min-width:560px;font-size:.98rem}
+table.cmp th,table.cmp td{border-bottom:1px solid var(--line);padding:10px 14px;text-align:left;vertical-align:top}
+table.cmp thead th{background:var(--surface);font-weight:600}
+table.cmp tbody th{font-weight:500}
+table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
+.note{background:var(--surface);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px;margin:24px 0}
+.note p:last-child{margin:0}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin:20px 0 8px;padding:0;list-style:none}
+.cards li{margin:0;border:1px solid var(--line);border-radius:10px;padding:18px 20px;max-width:none}
+.cards h2,.cards h3{font-size:1.1rem;margin:0 0 8px}
+.cards h2 a,.cards h3 a{text-decoration:none}
+.cards h2 a:hover,.cards h3 a:hover{text-decoration:underline}
+.cards p{color:var(--muted);margin:0;font-size:.98rem}
+.related{border-top:1px solid var(--line);margin-top:48px;padding-top:8px}
+.sources{color:var(--muted);font-size:.92rem}
+.foot-links{flex-wrap:wrap}
+@media(max-width:860px){.article{padding:28px 0 16px}.article h2{margin-top:36px}}

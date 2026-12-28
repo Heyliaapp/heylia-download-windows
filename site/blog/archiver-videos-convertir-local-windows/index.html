@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="fr-CA" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function(){var h=new Date().getHours(),t=(h>=7&&h<19)?'light':'dark';try{var s=sessionStorage.getItem('theme');if(s==='light'||s==='dark')t=s}catch(e){}document.documentElement.dataset.theme=t;})();
+<\/script>
+<title>Archiver ses vidéos et convertir ses fichiers localement sur Windows</title>
+<meta name="description" content="Gardez une copie de vos propres vidéos et convertissez vos fichiers sur votre PC Windows, sans rien envoyer sur un serveur, avec Heylia Download.">
+<link rel="canonical" href="https://download.heylia.ca/blog/archiver-videos-convertir-local-windows/">
+<link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/blog/archiver-videos-convertir-local-windows/">
+<link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/blog/archive-videos-convert-locally-windows/">
+<link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/blog/archiver-videos-convertir-local-windows/">
+<meta name="robots" content="index,follow">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_CA">
+<meta property="og:site_name" content="Heylia Download">
+<meta property="og:title" content="Archiver ses vidéos et convertir ses fichiers localement sur Windows">
+<meta property="og:description" content="Gardez une copie de vos propres vidéos et convertissez vos fichiers sur votre PC Windows, sans rien envoyer sur un serveur, avec Heylia Download.">
+<meta property="og:url" content="https://download.heylia.ca/blog/archiver-videos-convertir-local-windows/">
+<meta property="og:image" content="https://download.heylia.ca/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Archiver ses vidéos et convertir ses fichiers localement sur Windows">
+<meta name="twitter:description" content="Gardez une copie de vos propres vidéos et convertissez vos fichiers sur votre PC Windows, sans rien envoyer sur un serveur, avec Heylia Download.">
+<meta name="twitter:image" content="https://download.heylia.ca/og-image.png">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/sora-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/instrument-sans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://heylia.ca/#organization","name":"Heylia","url":"https://heylia.ca/"},{"@type":"Article","@id":"https://download.heylia.ca/blog/archiver-videos-convertir-local-windows/#article","headline":"Archiver ses propres vidéos et convertir ses fichiers sans rien envoyer sur un serveur","description":"Gardez une copie de vos propres vidéos et convertissez vos fichiers sur votre PC Windows, sans rien envoyer sur un serveur, avec Heylia Download.","inLanguage":"fr-CA","datePublished":"2026-12-28","dateModified":"2026-12-28","author":{"@id":"https://heylia.ca/#organization"},"publisher":{"@id":"https://heylia.ca/#organization"},"image":"https://download.heylia.ca/og-image.png","mainEntityOfPage":{"@type":"WebPage","@id":"https://download.heylia.ca/blog/archiver-videos-convertir-local-windows/"},"about":{"@id":"https://download.heylia.ca/#application"}},{"@type":"FAQPage","@id":"https://download.heylia.ca/blog/archiver-videos-convertir-local-windows/#faq","inLanguage":"fr-CA","mainEntity":[{"@type":"Question","name":"Puis-je télécharger toute une liste de lecture ?","acceptedAnswer":{"@type":"Answer","text":"Oui, jusqu’à 100 vidéos, si vous avez le droit de copier ce contenu."}},{"@type":"Question","name":"Heylia Download sauvegarde-t-il mes fichiers automatiquement ?","acceptedAnswer":{"@type":"Answer","text":"Non. Il télécharge et convertit ; la sauvegarde sur un autre support reste à faire par vous."}},{"@type":"Question","name":"Puis-je télécharger n’importe quelle vidéo ?","acceptedAnswer":{"@type":"Answer","text":"Téléchargez seulement du contenu que vous avez le droit de copier, par exemple vos propres vidéos ou du contenu dont l’auteur permet le téléchargement. Les vidéos privées ou réservées aux abonnés ne peuvent pas être téléchargées."}},{"@type":"Question","name":"Existe-t-il une version dans le navigateur, sur Mac ou sur téléphone ?","acceptedAnswer":{"@type":"Answer","text":"Non. La version publiée est l’application pour Windows 10/11 64 bits, offerte sur download.heylia.ca."}}]},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://download.heylia.ca/"},{"@type":"ListItem","position":2,"name":"Blogue","item":"https://download.heylia.ca/blog/"},{"@type":"ListItem","position":3,"name":"Archiver et convertir localement","item":"https://download.heylia.ca/blog/archiver-videos-convertir-local-windows/"}]}]}
+<\/script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="https://heylia.ca" aria-label="Heylia, accueil">
+      <img class="logo logo-jour" src="/logo/heylia-horizontal-jour.svg" alt="Heylia" width="112" height="24">
+      <img class="logo logo-nuit" src="/logo/heylia-horizontal-nuit.svg" alt="Heylia" width="112" height="24">
+      <span class="brand-sub">download</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="/">Accueil</a>
+      <a href="/alternatives/">Alternatives</a>
+      <a href="/blog/">Blogue</a>
+      <a href="/en/blog/archive-videos-convert-locally-windows/" lang="en" hreflang="en">English</a>
+    </nav>
+    <button class="theme" id="theme" type="button" aria-pressed="false">
+      <svg class="ico-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      <svg class="ico-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <span class="theme-label">Mode nuit</span>
+    </button>
+  </div>
+</header>
+
+<main id="contenu">
+<article class="article">
+  <div class="wrap narrow">
+      <nav class="crumbs" aria-label="Fil d’Ariane"><a href="/">Accueil</a> › <a href="/blog/">Blogue</a> › <span aria-current="page">Archiver et convertir localement</span></nav>
+      <h1>Archiver ses propres vidéos et convertir ses fichiers sans rien envoyer sur un serveur</h1>
+      <p class="byline">Par Heylia · 28 décembre 2026</p>
+      <p class="lead">Vos vidéos, vos photos et vos documents vous appartiennent. Voici comment en garder une copie et les convertir sur votre ordinateur.</p>
+      <div class="cta cta-inline">
+        <a class="btn" href="/telecharger/Heylia-Download-1.0.2-portable.zip" download><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14"/></svg>Télécharger pour Windows</a>
+        <p class="meta">Windows 10/11 · 64 bits · Gratuit · environ 843 Mo</p>
+        <p class="note-mobile">À télécharger sur un ordinateur Windows.</p>
+      </div>
+      <h2>Pourquoi archiver ses propres vidéos</h2>
+      <ul><li>Une plateforme peut supprimer une vidéo, fermer un compte ou changer ses règles.</li><li>Un fichier local se monte, se convertit et se sauvegarde comme vous le voulez.</li><li>Une copie sur un disque externe ou un NAS protège contre la perte de l’ordinateur.</li></ul>
+      <p>Archivez vos propres vidéos, ou du contenu que vous avez le droit de copier. Le contenu des autres reste protégé par le droit d’auteur.</p>
+      <h2>Garder une copie de ses vidéos publiées</h2>
+      <ol><li>Dans l’onglet <strong>Télécharger</strong>, collez le lien de votre vidéo.</li><li>Choisissez <strong>MP4</strong> et la meilleure qualité offerte.</li><li>Pour « Compatible Windows (H.264) », le fichier se lit partout. « Qualité maximale » garde la piste d’origine.</li><li>Pour une chaîne ou une série, une liste de lecture peut être téléchargée, jusqu’à 100 vidéos.</li></ol>
+      <h2>Convertir ses fichiers sans les envoyer en ligne</h2>
+      <ul><li><strong>Vidéo et son</strong> : MP4, MOV, MKV, WEBM, AVI, GIF ; MP3, WAV, FLAC, AAC, OGG, M4A.</li><li><strong>Images</strong> : PNG, JPEG, WebP, AVIF, GIF, BMP, TIFF, ICO, et lecture des photos HEIC d’iPhone.</li><li><strong>PDF</strong> : une image PNG ou JPEG par page, ou le texte en TXT.</li><li><strong>Word, Excel, PowerPoint</strong> : seulement si LibreOffice (gratuit) est installé.</li></ul>
+      <h2>Organiser son archive</h2>
+      <ol><li>Créez un dossier par année ou par projet.</li><li>Nommez les fichiers avec la date au début, par exemple 2026-12-28-titre.mp4.</li><li>Gardez l’original et, au besoin, une version convertie plus légère pour le partage.</li><li>Faites une deuxième copie sur un autre support.</li></ol>
+      <h2>Confidentialité</h2>
+      <p>Avec Heylia Download, aucun fichier n’est envoyé sur un serveur pour être traité, et l’application ne collecte rien. Seuls le téléchargement d’une vidéo à partir d’un lien et la mise à jour facultative du moteur utilisent Internet.</p>
+      <h2>Télécharger Heylia Download gratuitement</h2>
+      <p>Application portable pour Windows 10/11 64 bits, version 1.0.2 : <a href="/telecharger/Heylia-Download-1.0.2-portable.zip" download>Heylia-Download-1.0.2-portable.zip</a>. </p>
+      <div class="cta cta-inline">
+        <a class="btn" href="/telecharger/Heylia-Download-1.0.2-portable.zip" download><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 20h14"/></svg>Télécharger pour Windows</a>
+        <p class="meta">Windows 10/11 · 64 bits · Gratuit · environ 843 Mo</p>
+        <p class="note-mobile">À télécharger sur un ordinateur Windows.</p>
+      </div>
+      <p>Comme l’application n’est pas signée par un éditeur reconnu, Windows peut afficher « Windows a protégé votre ordinateur » au premier lancement. Cliquez sur « Informations complémentaires », puis sur « Exécuter quand même ». La <a href="/">page d’accueil</a> donne la somme SHA-256 du zip pour vérifier le fichier.</p>
+      <div class="note"><p>Ne téléchargez que du contenu que vous avez le droit de copier, par exemple vos propres vidéos ou du contenu dont l’auteur permet le téléchargement.</p></div>
+      <div class="related"><h2>À lire aussi</h2><ul><li><a href="/alternative-cloudconvert/">Alternative gratuite à CloudConvert</a></li><li><a href="/blog/extraire-audio-mp3-windows/">Extraire l’audio MP3 ou WAV d’une vidéo</a></li><li><a href="/blog/">Tous les articles</a></li></ul></div>
+  </div>
+</article>
+</main>
+
+<section id="faq" class="faq">
+  <div class="wrap narrow">
+    <h2 class="sec-title">Questions fréquentes</h2>
+    <details>
+      <summary>Puis-je télécharger toute une liste de lecture ?</summary>
+      <p>Oui, jusqu’à 100 vidéos, si vous avez le droit de copier ce contenu.</p>
+    </details>
+    <details>
+      <summary>Heylia Download sauvegarde-t-il mes fichiers automatiquement ?</summary>
+      <p>Non. Il télécharge et convertit ; la sauvegarde sur un autre support reste à faire par vous.</p>
+    </details>
+    <details>
+      <summary>Puis-je télécharger n’importe quelle vidéo ?</summary>
+      <p>Téléchargez seulement du contenu que vous avez le droit de copier, par exemple vos propres vidéos ou du contenu dont l’auteur permet le téléchargement. Les vidéos privées ou réservées aux abonnés ne peuvent pas être téléchargées.</p>
+    </details>
+    <details>
+      <summary>Existe-t-il une version dans le navigateur, sur Mac ou sur téléphone ?</summary>
+      <p>Non. La version publiée est l’application pour Windows 10/11 64 bits, offerte sur download.heylia.ca.</p>
+    </details>
+  </div>
+</section>
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <p class="legal">Ne téléchargez que du contenu que vous avez le droit de copier.</p>
+    <nav aria-label="Sites Heylia" class="foot-links">
+      <a href="/alternatives/">Alternatives</a>
+      <a href="/blog/">Blogue</a>
+      <a href="https://heylia.ca">Heylia</a>
+      <a href="https://zip.heylia.ca">Heylia Zip</a>
+      <a href="https://flow.heylia.ca">Heylia Flow</a>
+      <a href="https://www.youtube.com/@Heyliaapp" rel="me noopener">YouTube</a>
+      <a href="https://www.facebook.com/profile.php?id=61597184325104" rel="me noopener">Facebook</a>
+      <a href="https://www.instagram.com/heylia.ca/" rel="me noopener">Instagram</a>
+      <a href="https://www.tiktok.com/@heylia.ca" rel="me noopener">TikTok</a>
+    </nav>
+  </div>
+</footer>
+<script src="/main.js" defer><\/script>
+</body>
+</html>
