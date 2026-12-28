@@ -136,3 +136,48 @@ table.cmp tr:last-child th,table.cmp tr:last-child td{border-bottom:0}
 .sources{color:var(--muted);font-size:.92rem}
 .foot-links{flex-wrap:wrap}
 @media(max-width:860px){.article{padding:28px 0 16px}.article h2{margin-top:36px}}
+
+/* Phase 3 : outils dans le navigateur et bloc Écosystème Heylia */
+.tool{border:1px solid var(--line);border-radius:12px;padding:20px;margin:24px 0;background:var(--bg)}
+.tool fieldset{border:0;padding:0;margin:0}
+.tool legend{font-weight:600;font-family:Sora,system-ui,sans-serif;margin-bottom:12px;padding:0}
+.tool label{display:block;font-weight:500;margin:0 0 12px}
+.tool input[type=number],.tool input[type=text]{display:block;width:100%;margin-top:6px;min-height:48px;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--fg);font:inherit}
+.tool-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.tool-row-3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.tool-inline{display:flex;gap:10px;flex-wrap:wrap;margin-top:6px}
+.tool-inline input{flex:1 1 260px;margin-top:0}
+.btn-small{min-height:48px;padding:0 18px;font-size:1rem;border:0;cursor:pointer}
+.tool-label{font-weight:500;margin:4px 0 8px}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+.chip{display:inline-flex;align-items:center;min-height:40px;padding:6px 14px;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--fg);font:500 .95rem "Instrument Sans",sans-serif;cursor:pointer;text-decoration:none}
+.chip:hover{border-color:var(--muted)}
+.chip-on{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.chip-ghost{background:transparent}
+.tool-hint{color:var(--muted);font-size:.92rem;margin:8px 0 0}
+.tool-or{text-align:center;color:var(--muted);margin:4px 0 12px}
+.drop{border:2px dashed var(--line);border-radius:10px;padding:22px 16px;text-align:center;cursor:pointer;background:var(--surface)}
+.drop-on{border-color:var(--accent)}
+.drop input[type=file]{position:absolute;width:1px;height:1px;opacity:0;overflow:hidden}
+.drop-pick{display:inline;color:inherit;text-decoration:underline;cursor:pointer;font-weight:600;margin:0}
+.tool-result{margin-top:18px}
+.tool-result:empty{display:none}
+.tool-big{font-size:1.15rem;margin:0 0 12px}
+.tool-big strong{display:inline-block;font-family:Sora,system-ui,sans-serif;font-size:1.8rem;margin-left:6px}
+.tool-sub{color:var(--muted);font-weight:400}
+.tool-error{color:var(--fg);background:var(--surface);border-left:4px solid var(--accent);padding:10px 14px;border-radius:8px}
+.tool-dl{display:grid;grid-template-columns:minmax(120px,max-content) 1fr;gap:6px 18px;margin:0 0 12px}
+.tool-dl dt{color:var(--muted)}
+.tool-dl dd{margin:0;font-weight:500}
+.thumb-list{list-style:none;padding:0;margin:12px 0 0}
+.thumb-list li{border-top:1px solid var(--line);padding:12px 0;max-width:none}
+.thumb-name,.thumb-url,.thumb-actions{margin:0 0 6px}
+.thumb-url{word-break:break-all}
+.eco{margin-top:20px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+.eco-title{font-weight:600;margin:0 0 4px;color:var(--fg)}
+.eco-list{list-style:none;padding:0;margin:0;display:flex;flex-wrap:wrap;gap:4px 20px}
+.eco-list li{margin:0;max-width:none}
+.eco-list a{color:var(--muted);display:inline-flex;align-items:center;min-height:36px}
+.nav{flex-wrap:wrap}
+@media(max-width:560px){.tool-row,.tool-row-3{grid-template-columns:1fr}.tool{padding:16px}.tool-dl{grid-template-columns:1fr;gap:2px 0}.tool-dl dd{margin-bottom:8px}}
+@media(min-width:861px){.nav{gap:0}.nav a{padding:10px 9px}}

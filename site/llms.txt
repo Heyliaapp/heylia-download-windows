@@ -35,6 +35,20 @@ Points importants :
 - [Archiver ses vidéos et convertir ses fichiers localement sur Windows](https://download.heylia.ca/blog/archiver-videos-convertir-local-windows/) / [English](https://download.heylia.ca/en/blog/archive-videos-convert-locally-windows/)
 - [Enlever le fond d’images haute résolution sur Windows](https://download.heylia.ca/blog/enlever-fond-image-haute-resolution-windows/) / [English](https://download.heylia.ca/en/blog/remove-background-high-res-windows/)
 
+
+## Cas d’usage / Use cases
+- [Cas d’usage de Heylia Download sur Windows](https://download.heylia.ca/cas-usage/) / [English](https://download.heylia.ca/en/use-cases/)
+- [Heylia Download pour vidéastes et monteurs : MP4 4K/8K et conversion locale](https://download.heylia.ca/cas-usage/videastes-monteurs/) / [English](https://download.heylia.ca/en/use-cases/videographers-editors/)
+- [Heylia Download pour créateurs et podcasteurs : MP3 320 kbps et WAV en local](https://download.heylia.ca/cas-usage/createurs-podcasteurs/) / [English](https://download.heylia.ca/en/use-cases/creators-podcasters/)
+- [Détourage de photos produits et conversion d’images par lot sur Windows](https://download.heylia.ca/cas-usage/ecommerce-detourage/) / [English](https://download.heylia.ca/en/use-cases/ecommerce-background-removal/)
+
+## Outils gratuits dans le navigateur / Free browser tools
+Petits utilitaires gratuits qui fonctionnent dans le navigateur (calculs et liens). Ce ne sont pas l’application Heylia Download, qui est une application Windows 10/11 64 bits. Aucune version web de l’application n’est publiée.
+- [Outils gratuits dans le navigateur : poids, miniatures, ratio](https://download.heylia.ca/outils/) / [English](https://download.heylia.ca/en/tools/)
+- [Calculateur de poids de vidéo gratuit (Mo, Go)](https://download.heylia.ca/outils/calculateur-poids-video/) / [English](https://download.heylia.ca/en/tools/video-size-calculator/)
+- [Extracteur de miniature YouTube : liens des images](https://download.heylia.ca/outils/extracteur-miniature-youtube/) / [English](https://download.heylia.ca/en/tools/youtube-thumbnail-extractor/)
+- [Vérificateur de résolution et de ratio vidéo ou image](https://download.heylia.ca/outils/verificateur-resolution-ratio/) / [English](https://download.heylia.ca/en/tools/resolution-ratio-checker/)
+
 ## Détails
 - [Description complète](https://download.heylia.ca/llms-full.txt) : les quatre onglets, la confidentialité, l'installation et l'avertissement SmartScreen.
 - [Plan du site](https://download.heylia.ca/sitemap.xml)

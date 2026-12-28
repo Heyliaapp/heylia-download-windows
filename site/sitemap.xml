@@ -196,4 +196,116 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/blog/remove-background-high-res-windows/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/blog/enlever-fond-image-haute-resolution-windows/"/>
   </url>
+  <url>
+    <loc>https://download.heylia.ca/cas-usage/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/cas-usage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/use-cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/cas-usage/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/en/use-cases/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/cas-usage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/use-cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/cas-usage/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/cas-usage/videastes-monteurs/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/cas-usage/videastes-monteurs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/use-cases/videographers-editors/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/cas-usage/videastes-monteurs/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/en/use-cases/videographers-editors/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/cas-usage/videastes-monteurs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/use-cases/videographers-editors/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/cas-usage/videastes-monteurs/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/cas-usage/createurs-podcasteurs/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/cas-usage/createurs-podcasteurs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/use-cases/creators-podcasters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/cas-usage/createurs-podcasteurs/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/en/use-cases/creators-podcasters/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/cas-usage/createurs-podcasteurs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/use-cases/creators-podcasters/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/cas-usage/createurs-podcasteurs/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/cas-usage/ecommerce-detourage/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/cas-usage/ecommerce-detourage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/use-cases/ecommerce-background-removal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/cas-usage/ecommerce-detourage/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/en/use-cases/ecommerce-background-removal/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/cas-usage/ecommerce-detourage/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/use-cases/ecommerce-background-removal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/cas-usage/ecommerce-detourage/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/outils/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/outils/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/outils/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/en/tools/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/outils/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/tools/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/outils/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/outils/calculateur-poids-video/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/outils/calculateur-poids-video/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/tools/video-size-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/outils/calculateur-poids-video/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/en/tools/video-size-calculator/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/outils/calculateur-poids-video/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/tools/video-size-calculator/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/outils/calculateur-poids-video/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/outils/extracteur-miniature-youtube/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/outils/extracteur-miniature-youtube/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/tools/youtube-thumbnail-extractor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/outils/extracteur-miniature-youtube/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/en/tools/youtube-thumbnail-extractor/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/outils/extracteur-miniature-youtube/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/tools/youtube-thumbnail-extractor/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/outils/extracteur-miniature-youtube/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/outils/verificateur-resolution-ratio/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/outils/verificateur-resolution-ratio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/tools/resolution-ratio-checker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/outils/verificateur-resolution-ratio/"/>
+  </url>
+  <url>
+    <loc>https://download.heylia.ca/en/tools/resolution-ratio-checker/</loc>
+    <lastmod>2026-12-28</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr-CA" href="https://download.heylia.ca/outils/verificateur-resolution-ratio/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://download.heylia.ca/en/tools/resolution-ratio-checker/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://download.heylia.ca/outils/verificateur-resolution-ratio/"/>
+  </url>
 </urlset>

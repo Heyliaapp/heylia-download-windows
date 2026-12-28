@@ -80,6 +80,24 @@ Comparaisons honnêtes entre Heylia Download (application Windows 10/11 64 bits)
 - Archiver ses vidéos et convertir ses fichiers localement sur Windows : https://download.heylia.ca/blog/archiver-videos-convertir-local-windows/ (English: https://download.heylia.ca/en/blog/archive-videos-convert-locally-windows/)
 - Enlever le fond d’images haute résolution sur Windows : https://download.heylia.ca/blog/enlever-fond-image-haute-resolution-windows/ (English: https://download.heylia.ca/en/blog/remove-background-high-res-windows/)
 
+
+## Cas d’usage
+Pages qui expliquent comment utiliser l’application Windows Heylia Download selon le métier : vidéastes et monteurs (MP4 4K/8K, conversion locale avec FFmpeg), créateurs et podcasteurs (MP3 320 kbps, WAV ou FLAC en local), e-commerce et graphisme (détourage local BiRefNet sans limite de taille imposée depuis la version 1.0.2, conversion d’images par lot).
+- Cas d’usage de Heylia Download sur Windows : https://download.heylia.ca/cas-usage/ (English: https://download.heylia.ca/en/use-cases/)
+- Heylia Download pour vidéastes et monteurs : MP4 4K/8K et conversion locale : https://download.heylia.ca/cas-usage/videastes-monteurs/ (English: https://download.heylia.ca/en/use-cases/videographers-editors/)
+- Heylia Download pour créateurs et podcasteurs : MP3 320 kbps et WAV en local : https://download.heylia.ca/cas-usage/createurs-podcasteurs/ (English: https://download.heylia.ca/en/use-cases/creators-podcasters/)
+- Détourage de photos produits et conversion d’images par lot sur Windows : https://download.heylia.ca/cas-usage/ecommerce-detourage/ (English: https://download.heylia.ca/en/use-cases/ecommerce-background-removal/)
+
+## Outils gratuits dans le navigateur
+Trois petits utilitaires gratuits, sans compte, dont les calculs se font dans le navigateur, sans serveur. Ce ne sont pas l’application Heylia Download : ils ne téléchargent pas, ne convertissent pas et ne détourent pas de fichiers. Aucune version web de l’application Heylia Download n’est publiée.
+- Calculateur de poids de vidéo : estime la taille d’une vidéo ou d’un MP3 selon la durée, le débit vidéo (Mb/s) et le débit audio (kb/s), en Mo et en Go.
+- Extracteur de miniature YouTube : à partir d’un lien ou d’un ID YouTube, donne les liens des miniatures hébergées par YouTube (maxresdefault, sddefault, hqdefault, mqdefault). L’aperçu des images n’est pas affiché sur la page.
+- Vérificateur de résolution et de ratio : à partir d’une largeur et d’une hauteur, ou d’une image ou vidéo lue localement dans le navigateur, donne le ratio, les mégapixels, l’orientation et les formats courants correspondants.
+- Outils gratuits dans le navigateur : poids, miniatures, ratio : https://download.heylia.ca/outils/ (English: https://download.heylia.ca/en/tools/)
+- Calculateur de poids de vidéo gratuit (Mo, Go) : https://download.heylia.ca/outils/calculateur-poids-video/ (English: https://download.heylia.ca/en/tools/video-size-calculator/)
+- Extracteur de miniature YouTube : liens des images : https://download.heylia.ca/outils/extracteur-miniature-youtube/ (English: https://download.heylia.ca/en/tools/youtube-thumbnail-extractor/)
+- Vérificateur de résolution et de ratio vidéo ou image : https://download.heylia.ca/outils/verificateur-resolution-ratio/ (English: https://download.heylia.ca/en/tools/resolution-ratio-checker/)
+
 ## Liens officiels
 - Site officiel : https://download.heylia.ca/
 - English page: https://download.heylia.ca/en/
