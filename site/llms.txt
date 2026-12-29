@@ -1,19 +1,19 @@
 # Heylia Download
 
-> Heylia Download est une application de bureau gratuite et portable pour Windows 10 et Windows 11 (64 bits), publiée par Heylia (BAR Marketing). Elle télécharge des vidéos en MP4 ou des sons en MP3, convertit des images, enlève le fond de photos et convertit des fichiers. Tout le traitement se fait sur l'ordinateur de l'utilisateur, sans compte et sans télémétrie.
+> Heylia Download est une application de bureau gratuite pour Windows 10 et Windows 11 (64 bits), publiée par Heylia (BAR Marketing). Elle télécharge des vidéos en MP4 ou des sons en MP3, convertit des images, enlève le fond de photos et convertit des fichiers. Tout le traitement se fait sur l'ordinateur de l'utilisateur, sans compte et sans télémétrie.
 
-Version actuelle : 1.0.2 (publiée le 27 décembre 2026). Fichier : Heylia-Download-1.0.2-portable.zip, 843 376 603 octets, SHA-256 9a9eb12cc1e2c85ea1fc51b66a5a80caf002adc8b73a1b6b1fc808af207a5d7f.
+Version actuelle : 1.0.3. Installateur : Heylia-Download-Setup-1.0.3.exe, 739 554 310 octets, SHA-256 dea4134be72d9889228e1bc7b6de8a56495397c5ecdf44f6efc3061052659fb9.
 
 Points importants :
 - Seule l'application Windows est publiée. Il n'y a pas de version web, Mac ou mobile publiée.
-- L'application est portable : on extrait le zip et on lance « Heylia Download.exe », sans installation ni droits d'administrateur.
+- Un seul installateur .exe : on double-clique, on suit l'assistant en français, sans droits d'administrateur. Les raccourcis du Bureau et du menu Démarrer sont créés, et la désinstallation se fait dans Paramètres, Applications.
 - L'application n'est pas signée par un certificat d'éditeur. Windows SmartScreen peut donc afficher « Windows a protégé votre ordinateur » au premier lancement. On clique sur « Informations complémentaires », puis sur « Exécuter quand même ».
 - Téléchargez seulement du contenu que vous avez le droit de copier.
 
 ## Pages officielles
 - [Heylia Download (français)](https://download.heylia.ca/) : présentation, installation, questions fréquentes et somme SHA-256.
 - [Heylia Download (English)](https://download.heylia.ca/en/) : English version of the official page.
-- [Téléchargement de la version 1.0.2](https://download.heylia.ca/telecharger/Heylia-Download-1.0.2-portable.zip) : lien permanent vers le zip Windows, hébergé sur GitHub Releases.
+- [Téléchargement de la version 1.0.3](https://download.heylia.ca/telecharger/Heylia-Download-Setup-1.0.3.exe) : lien permanent vers l'installateur Windows, relayé depuis GitHub Releases.
 - [Dépôt de distribution GitHub](https://github.com/Heyliaapp/heylia-download-windows) : versions publiées et fichiers du site.
 - [Heylia](https://heylia.ca/) : site de Heylia.
 

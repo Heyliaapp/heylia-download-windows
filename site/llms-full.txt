@@ -1,11 +1,11 @@
 # Heylia Download — description complète
 
-> Heylia Download est une application de bureau gratuite et portable pour Windows 10 et Windows 11 (64 bits), publiée par Heylia (BAR Marketing, Québec). Elle réunit quatre outils dans une seule fenêtre : Télécharger, Images, Enlever le fond et Convertir. Tout le traitement se fait sur l'ordinateur de l'utilisateur. Aucun compte n'est requis et l'application ne collecte rien.
+> Heylia Download est une application de bureau gratuite pour Windows 10 et Windows 11 (64 bits), publiée par Heylia (BAR Marketing, Québec). Elle réunit quatre outils dans une seule fenêtre : Télécharger, Images, Enlever le fond et Convertir. Tout le traitement se fait sur l'ordinateur de l'utilisateur. Aucun compte n'est requis et l'application ne collecte rien.
 
-Version actuelle : 1.0.2, publiée le 27 décembre 2026.
-Fichier : Heylia-Download-1.0.2-portable.zip
-Taille : 843 376 603 octets (environ 843 Mo)
-SHA-256 : 9a9eb12cc1e2c85ea1fc51b66a5a80caf002adc8b73a1b6b1fc808af207a5d7f
+Version actuelle : 1.0.3.
+Fichier : Heylia-Download-Setup-1.0.3.exe (installateur Windows)
+Taille : 739 554 310 octets (environ 740 Mo)
+SHA-256 : dea4134be72d9889228e1bc7b6de8a56495397c5ecdf44f6efc3061052659fb9
 Prix : gratuit.
 Langue de l'application : français.
 Plateforme : Windows 10/11, 64 bits seulement. Aucune version web, Mac, Linux ou mobile n'est publiée.
@@ -45,15 +45,14 @@ Plateforme : Windows 10/11, 64 bits seulement. Aucune version web, Mac, Linux ou
 - Seuls le téléchargement d'une vidéo et la mise à jour facultative du moteur de téléchargement (yt-dlp) utilisent Internet.
 
 ## Installation
-1. Télécharger « Heylia-Download-1.0.2-portable.zip » depuis https://download.heylia.ca/.
-2. Clic droit sur le zip, puis « Extraire tout… ».
-3. Ouvrir le dossier « Heylia Download » et double-cliquer sur « Heylia Download.exe ». Rien n'est installé dans Windows et aucun droit d'administrateur n'est requis.
-4. Facultatif : créer un raccourci sur le Bureau.
+1. Télécharger l'installateur « Heylia-Download-Setup-1.0.3.exe » depuis https://download.heylia.ca/.
+2. Double-cliquer sur le fichier téléchargé. Aucun droit d'administrateur n'est demandé (installation par utilisateur).
+3. Suivre l'assistant, en français. Les raccourcis du Bureau et du menu Démarrer sont créés automatiquement. À la fin, « Lancer Heylia Download ».
 
-Désinstallation : fermer l'application et supprimer le dossier. Les réglages sont dans %APPDATA%\Heylia Download.
+Désinstallation : Paramètres de Windows, Applications, « Heylia Download », Désinstaller. Les réglages dans %APPDATA%\Heylia Download sont conservés.
 
 ## Avertissement de Windows (SmartScreen)
-L'application n'est pas signée par un certificat d'éditeur reconnu. Windows SmartScreen peut donc afficher « Windows a protégé votre ordinateur » au premier lancement. Cela ne veut pas dire que le fichier est dangereux. Cliquer sur « Informations complémentaires », puis sur « Exécuter quand même ». L'avertissement n'apparaît qu'une fois. On peut vérifier l'intégrité du zip avec la somme SHA-256 ci-dessus.
+L'application n'est pas signée par un certificat d'éditeur reconnu. Windows SmartScreen peut donc afficher « Windows a protégé votre ordinateur » au premier lancement. Cela ne veut pas dire que le fichier est dangereux. Cliquer sur « Informations complémentaires », puis sur « Exécuter quand même ». L'avertissement n'apparaît qu'une fois. On peut vérifier l'intégrité de l'installateur avec la somme SHA-256 ci-dessus.
 
 ## Questions fréquentes
 - Heylia Download est-il gratuit ? Oui, sans compte et sans publicité.
@@ -101,7 +100,7 @@ Trois petits utilitaires gratuits, sans compte, dont les calculs se font dans le
 ## Liens officiels
 - Site officiel : https://download.heylia.ca/
 - English page: https://download.heylia.ca/en/
-- Téléchargement : https://download.heylia.ca/telecharger/Heylia-Download-1.0.2-portable.zip
+- Téléchargement : https://download.heylia.ca/telecharger/Heylia-Download-Setup-1.0.3.exe
 - Dépôt de distribution : https://github.com/Heyliaapp/heylia-download-windows
 - Heylia : https://heylia.ca/
 - Résumé court : https://download.heylia.ca/llms.txt
