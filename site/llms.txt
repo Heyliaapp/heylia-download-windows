@@ -2,7 +2,7 @@
 
 > Heylia Download est une application de bureau gratuite pour Windows 10 et Windows 11 (64 bits), publiée par Heylia (BAR Marketing). Elle télécharge des vidéos en MP4 ou des sons en MP3, convertit des images, enlève le fond de photos et convertit des fichiers. Tout le traitement se fait sur l'ordinateur de l'utilisateur, sans compte et sans télémétrie.
 
-Version actuelle : 1.0.3. Installateur : Heylia-Download-Setup-1.0.3.exe, 739 554 310 octets, SHA-256 dea4134be72d9889228e1bc7b6de8a56495397c5ecdf44f6efc3061052659fb9.
+Version actuelle : 1.0.4. Installateur : Heylia-Download-Setup-1.0.4.exe, 739 541 470 octets, SHA-256 898e73743f1ffdb8bba5910390356763cca84af08b6f5ece18958c4ab04010c5.
 
 Points importants :
 - Seule l'application Windows est publiée. Il n'y a pas de version web, Mac ou mobile publiée.
@@ -13,7 +13,7 @@ Points importants :
 ## Pages officielles
 - [Heylia Download (français)](https://download.heylia.ca/) : présentation, installation, questions fréquentes et somme SHA-256.
 - [Heylia Download (English)](https://download.heylia.ca/en/) : English version of the official page.
-- [Téléchargement de la version 1.0.3](https://download.heylia.ca/telecharger/Heylia-Download-Setup-1.0.3.exe) : lien permanent vers l'installateur Windows, relayé depuis GitHub Releases.
+- [Téléchargement de la version 1.0.4](https://download.heylia.ca/telecharger/Heylia-Download-Setup-1.0.4.exe) : lien permanent vers l'installateur Windows, relayé depuis GitHub Releases.
 - [Dépôt de distribution GitHub](https://github.com/Heyliaapp/heylia-download-windows) : versions publiées et fichiers du site.
 - [Heylia](https://heylia.ca/) : site de Heylia.
 

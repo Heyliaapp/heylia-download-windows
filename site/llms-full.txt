@@ -2,10 +2,10 @@
 
 > Heylia Download est une application de bureau gratuite pour Windows 10 et Windows 11 (64 bits), publiée par Heylia (BAR Marketing, Québec). Elle réunit quatre outils dans une seule fenêtre : Télécharger, Images, Enlever le fond et Convertir. Tout le traitement se fait sur l'ordinateur de l'utilisateur. Aucun compte n'est requis et l'application ne collecte rien.
 
-Version actuelle : 1.0.3.
-Fichier : Heylia-Download-Setup-1.0.3.exe (installateur Windows)
-Taille : 739 554 310 octets (environ 740 Mo)
-SHA-256 : dea4134be72d9889228e1bc7b6de8a56495397c5ecdf44f6efc3061052659fb9
+Version actuelle : 1.0.4.
+Fichier : Heylia-Download-Setup-1.0.4.exe (installateur Windows)
+Taille : 739 541 470 octets (environ 740 Mo)
+SHA-256 : 898e73743f1ffdb8bba5910390356763cca84af08b6f5ece18958c4ab04010c5
 Prix : gratuit.
 Langue de l'application : français.
 Plateforme : Windows 10/11, 64 bits seulement. Aucune version web, Mac, Linux ou mobile n'est publiée.
@@ -45,7 +45,7 @@ Plateforme : Windows 10/11, 64 bits seulement. Aucune version web, Mac, Linux ou
 - Seuls le téléchargement d'une vidéo et la mise à jour facultative du moteur de téléchargement (yt-dlp) utilisent Internet.
 
 ## Installation
-1. Télécharger l'installateur « Heylia-Download-Setup-1.0.3.exe » depuis https://download.heylia.ca/.
+1. Télécharger l'installateur « Heylia-Download-Setup-1.0.4.exe » depuis https://download.heylia.ca/.
 2. Double-cliquer sur le fichier téléchargé. Aucun droit d'administrateur n'est demandé (installation par utilisateur).
 3. Suivre l'assistant, en français. Les raccourcis du Bureau et du menu Démarrer sont créés automatiquement. À la fin, « Lancer Heylia Download ».
 
@@ -100,7 +100,7 @@ Trois petits utilitaires gratuits, sans compte, dont les calculs se font dans le
 ## Liens officiels
 - Site officiel : https://download.heylia.ca/
 - English page: https://download.heylia.ca/en/
-- Téléchargement : https://download.heylia.ca/telecharger/Heylia-Download-Setup-1.0.3.exe
+- Téléchargement : https://download.heylia.ca/telecharger/Heylia-Download-Setup-1.0.4.exe
 - Dépôt de distribution : https://github.com/Heyliaapp/heylia-download-windows
 - Heylia : https://heylia.ca/
 - Résumé court : https://download.heylia.ca/llms.txt

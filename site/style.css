@@ -20,8 +20,7 @@ a{color:inherit}
 .top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;gap:24px;min-height:64px}
 .brand{display:flex;align-items:center;gap:8px;text-decoration:none;min-height:44px}
-.logo{height:24px;width:auto}
-.brand-sub{font-family:Sora,sans-serif;font-weight:300;font-size:1.05rem;color:var(--fg)}
+.logo{height:30px;width:auto}
 .nav{display:flex;gap:4px;margin-left:auto}
 .nav a{text-decoration:none;font-weight:500;padding:10px 12px;min-height:44px;display:flex;align-items:center;color:var(--muted)}
 .nav a:hover{color:var(--fg)}
@@ -92,7 +91,10 @@ code{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:.92em
 @media(max-width:560px){
  .wrap{padding:0 16px}
  .bar{gap:8px;min-height:56px}
- .brand-sub{display:none}
+ .logo{height:24px}
+ .bar{flex-wrap:wrap;row-gap:0}
+ .brand{flex:1 0 100%}
+ .nav{margin-left:0;flex:1}
  .theme-label{display:none}
  .theme{padding:0;width:44px;justify-content:center}
  .nav a{padding:10px 6px;font-size:.95rem}
